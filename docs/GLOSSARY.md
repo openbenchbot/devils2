@@ -1,0 +1,2 @@
+- **SLA (Service Level Agreement):** An agreement that sets a measurable target, such as the time allowed to remediate a finding.
+- **KEV (Known Exploited Vulnerabilities):** CISA’s catalog of vulnerabilities with confirmed exploitation in the wild.
