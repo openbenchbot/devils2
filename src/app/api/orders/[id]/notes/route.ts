@@ -10,10 +10,15 @@ export async function PATCH(request: NextRequest, { params }: { params: { id: st
   }
 
   const { notes } = await request.json()
-  const order = await prisma.order.update({
-    where: { id: Number(params.id) },
+  // Only the customer who placed the order can change its notes.
+  const { count } = await prisma.order.updateMany({
+    where: { id: Number(params.id), userId: user.userId },
     data: { notes },
   })
+  if (count === 0) {
+    return NextResponse.json({ error: 'Order not found' }, { status: 404 })
+  }
 
+  const order = await prisma.order.findFirst({ where: { id: Number(params.id), userId: user.userId } })
   return NextResponse.json({ order })
 }
