@@ -1,2 +1,2 @@
 #!/bin/sh
-exec curl --fail --silent --show-error --max-time 5 --output /dev/null http://localhost:8080/ready
+exec curl -fsS --max-time 5 http://localhost:8080/ready >/dev/null
