@@ -126,7 +126,4 @@ This project is for educational purposes only.
 
 **Must be 21+ to purchase alcoholic beverages.**
 
-
-
-
-
+A review receipt records the commit that was checked.
