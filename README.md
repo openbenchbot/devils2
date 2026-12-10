@@ -33,8 +33,8 @@ A premium spirits and cocktails e-commerce website built with Next.js 14.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd devils-advocate
+git clone https://github.com/openbenchbot/devils2.git
+cd devils2
 ```
 
 2. Install dependencies:
