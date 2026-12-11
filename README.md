@@ -126,7 +126,4 @@ This project is for educational purposes only.
 
 **Must be 21+ to purchase alcoholic beverages.**
 
-
-
-
-
+To inspect the local database after seeding, run `npm run db:studio`.
